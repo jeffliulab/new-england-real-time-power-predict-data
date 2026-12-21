@@ -1,15 +1,15 @@
 {
-  "built_at": "2026-12-20T09:57:08.900426+00:00",
-  "code_sha": "8e36efd8482c3363eca39d3307ab93b9e8597a49\n8e36efd8482c3363eca39d3307ab93b9e8597a49",
+  "built_at": "2026-12-21T11:29:21.410614+00:00",
+  "code_sha": "65b446110db330e4210e9b88c3b6b095fc829450\n65b446110db330e4210e9b88c3b6b095fc829450",
   "data_period": {
-    "first_forecast_start": "2026-12-13T00:00:00",
-    "last_forecast_start": "2026-12-19T00:00:00",
-    "last_truth_hour": "2026-12-19T23:00:00"
+    "first_forecast_start": "2026-12-14T00:00:00",
+    "last_forecast_start": "2026-12-20T00:00:00",
+    "last_truth_hour": "2026-12-20T23:00:00"
   },
   "n_forecasts": 7,
   "summary_mape_pct": {
-    "baseline": 9.799806811979838,
-    "chronos": 6.489931379045759,
-    "ensemble": 6.632355949708393
+    "baseline": 9.199578221355166,
+    "chronos": 6.133521756955555,
+    "ensemble": 6.276876849787576
   }
 }
